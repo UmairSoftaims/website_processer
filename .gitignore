@@ -1,0 +1,5 @@
+.env
+output.csv
+output copy.csv
+*.csv
+**/*.csv
